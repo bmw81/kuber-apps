@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: nginx-config
+  namespace: default
+data:
+  index.html: |
+    <!DOCTYPE html>
+    <html>
+    <head>
+      <title>Hello from ConfigMap!!!</title>
+    </head>
+    <body>
+      <h1>Привет от Kubernetes! Mike White</h1>
+    </body>
+    </html>
